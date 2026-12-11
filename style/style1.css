@@ -1,0 +1,30 @@
+h1 {
+    border-bottom: 3px solid rgba(0, 30, 255, 0.884);
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 18%;
+    background-color: rgba(146, 154, 212, 0.884);
+    
+    }
+
+li a {
+    display: block;
+    color: rgba(255, 255, 255, 0.884);
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+li a:hover {
+    background-color: rgba(0, 30, 255, 0.884);
+    color: rgba(255, 255, 255, 0.884);
+
+}
+
+.active {
+    background-color: rgba(255, 0, 0, 0.884);
+    color: rgba(255, 255, 255, 0.884);
+}
