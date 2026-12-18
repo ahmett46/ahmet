@@ -34,7 +34,8 @@ li a:hover {
 }
 
 .active {
-    color: #f25022 ;
+   
+    color: rgba(255, 255, 255, 0.884);
 }
 
 .yazi {
